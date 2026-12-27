@@ -1,123 +1,99 @@
 <div align="center">
-
-<!-- GLITCH CYBERPUNK NAME HEADER (REAL RGB GLITCH ANIMATION) -->
-<a href="https://felich-dev.vercel.app">
-  <img src="https://raw.githubusercontent.com/felichpehagasaginting-code/felichpehagasaginting-code/main/assets/glitch-felich.svg" width="100%" alt="Glitch Felich" />
-</a>
-
-<!-- CUTE AI ROBOT COMPANIONS -->
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://media.giphy.com/media/unQ3IJU2RG7DO/giphy.gif" width="95px" alt="Claude Code" /><br/>
-      <b>🤖 Claude Code</b><br/>
-      <sub><i>"Analyzing data..."</i></sub>
-    </td>
-    <td align="center" width="34%">
-      <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="105px" alt="Cyber Droid" /><br/>
-      <b>⚡ Overclock Bot</b><br/>
-      <sub><i>"Edge AI Online!"</i></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://media.giphy.com/media/ASd0Ukj0y3qMM/giphy.gif" width="95px" alt="Codex Code" /><br/>
-      <b>🧠 Codex Code</b><br/>
-      <sub><i>"Compiling systems..."</i></sub>
-    </td>
-  </tr>
-</table>
-
-<!-- TAGLINE -->
-<p align="center">
-  <b>🌿 Software & Applied AI Product Engineer • Agri-Tech • BPDP Scholar 🌿</b>
-</p>
-
-<!-- CTA BUTTON TO PORTFOLIO -->
-<p align="center">
-  <a href="https://felich-dev.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_EXPLORE_FLAGSHIP_WORK-felich.dev-556B14?style=for-the-badge&logo=safari&logoColor=white&labelColor=2B380B" alt="Portfolio" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/felich-pehagasa-ginting-11aba42a9" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-556B14?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/fel.comp" target="_blank">
-    <img src="https://img.shields.io/badge/INSTAGRAM-6B881F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:felichpebagasaginting@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-4A5D12?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-<!-- ANIMATED LIGHTNING / WAVE DIVIDER -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6B881F,50:C4D696,100:6B881F&height=4&section=header" width="100%" />
-
-</div>
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
-  <!-- Dynamic Animated Tech Stack Icons -->
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,dart,cpp,nextjs,react,tailwind,flutter,fastapi,express,nodejs,postgres,firebase,docker,linux,git,github&perline=9" />
+  <a href="https://lichz-eng.vercel.app">
+    <img src="assets/wrapped-2026/01-hero-bento.svg" width="100%" alt="felich — 2026 GitHub Wrapped: 5,143 contributions, 28 original public repositories, October peak, 35-day streak, and 124 active days." />
   </a>
 </div>
 
-<br/>
+<br />
 
-<!-- ANIMATED DIVIDER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6B881F,50:C4D696,100:6B881F&height=4&section=header" width="100%" />
-</div>
+Software and Edge AI engineer based in Bekasi, studying **D4 TRPL** at Politeknik Citra Widya Edukasi. I build palm oil grading systems, real-time 3D industrial twins, and civic web apps for campus. Currently **Ketua Umum DPM Politeknik CWE (2027)** and founder of **4tune.labs**.
 
-## 🚀 Highlighted Systems
+<p align="left">
+  <a href="https://lichz-eng.vercel.app"><img src="https://img.shields.io/badge/Portfolio-lichz--eng.vercel.app-1144D8?style=flat-square&labelColor=0E1117" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/felich-pehagasa-ginting-11aba42a9"><img src="https://img.shields.io/badge/LinkedIn-felich--pehagasa--ginting-0E1117?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/fel.comp"><img src="https://img.shields.io/badge/Instagram-%40fel.comp-F25016?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:felichpehagasa@gmail.com"><img src="https://img.shields.io/badge/Email-felichpehagasa%40gmail.com-0D2B1D?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+---
+
+## Selected Systems
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌴 <a href="https://github.com/felichpehagasaginting-code/Edge_AI_PalmOil">Edge_AI_PalmOil</a></h3>
-      <p>Edge AI Palm Oil grading system using <b>MAX78000 CNN</b>, ESP-12E gateway (MQTT/LoRa failover), and TimescaleDB analytics.</p>
-      <img src="https://img.shields.io/badge/Stack-Python_•_C++_•_IoT-556B14?style=flat-square" alt="Stack" />
+      <strong><a href="https://github.com/felichpehagasaginting-code/MILL-FLOW-3D">MILL-FLOW-3D</a></strong><br />
+      <sub>Real-time 3D spatial command center covering 4 palm oil mill zones from weighbridge and loading ramp through clarification and tank farm.</sub><br />
+      <code>TypeScript</code> <code>3D Digital Twin</code>
     </td>
     <td width="50%" valign="top">
-      <h3>🚜 <a href="https://github.com/felichpehagasaginting-code/Estate-Harvest-Rotation-Planner">Estate-Harvest-Rotation-Planner</a></h3>
-      <p>Data-driven FFB harvest rotation priority system for oil palm estates, converting manual intuition into automated scheduling.</p>
-      <img src="https://img.shields.io/badge/Stack-Flutter_•_Dart_•_Mobile-6B881F?style=flat-square" alt="Stack" />
+      <strong><a href="https://github.com/felichpehagasaginting-code/Edge_AI_PalmOil">Edge_AI_PalmOil</a></strong><br />
+      <sub>4-class FFB grading system running on MAX78000FTHR with an ESP-12E gateway (MQTT/LoRa failover) and TimescaleDB analytics.</sub><br />
+      <code>Python</code> <code>MAX78000</code> <code>IoT</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💻 <a href="https://github.com/felichpehagasaginting-code/PemrogramanTRPL">PemrogramanTRPL</a></h3>
-      <p>Interactive code learning platform featuring live Python execution, quizzes, gamification badges, and leaderboards.</p>
-      <img src="https://img.shields.io/badge/Stack-Next.js_16_•_TypeScript-4A5D12?style=flat-square" alt="Stack" />
+      <strong><a href="https://github.com/felichpehagasaginting-code/RampGradeAI">RampGradeAI</a></strong><br />
+      <sub>Deep learning FFB ripeness detection and supply-chain traceability prototype built for a BPDP 2026–2027 research proposal.</sub><br />
+      <code>Python</code> <code>Computer Vision</code>
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/felichpehagasaginting-code/FlightTracker">FlightTracker</a></h3>
-      <p>Automated real-time flight ticket price monitor (Medan KNO ➔ Jakarta CGK) with Playwright scraping & Telegram alerts.</p>
-      <img src="https://img.shields.io/badge/Stack-JavaScript_•_Playwright-8AA82A?style=flat-square" alt="Stack" />
+      <strong><a href="https://github.com/felichpehagasaginting-code/SmartPemira-PoltekCWE">SmartPemira-PoltekCWE</a></strong><br />
+      <sub>Integrated campus e-voting platform for Politeknik CWE with a zero-knowledge ballot design. <a href="https://smart-pemira-poltek-cwe.vercel.app">Live demo</a>.</sub><br />
+      <code>Next.js 16</code> <code>TypeScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/felichpehagasaginting-code/PortalDPM">PortalDPM</a></strong><br />
+      <sub>Official portal for DPM Politeknik CWE (2027): legislation archive (JDIH), meeting minutes, ormawa KPI reports, and student aspirations.</sub><br />
+      <code>TypeScript</code> <code>Civic Tech</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/felichpehagasaginting-code/Felys">Felys</a></strong><br />
+      <sub>Student workspace unifying academic planning, multi-account finance tracking, and an integrated AI assistant with Firebase sync. <a href="https://felys.vercel.app">Live demo</a>.</sub><br />
+      <code>TypeScript</code> <code>Next.js</code> <code>Firebase</code>
     </td>
   </tr>
 </table>
 
----
-
-## 🌿 Activity & Contribution Pulse
-
-<div align="center">
-  <!-- Dynamic Real-time Activity Graph in Matcha Palette -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=felichpehagasaginting-code&bg_color=FAFFEB&color=556B14&line=6B881F&point=2B380B&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
-</div>
-
-<br/>
+<sub>More projects: <a href="https://github.com/felichpehagasaginting-code/lichz-eng">lichz-eng (NOCTARA portfolio)</a> · <a href="https://github.com/felichpehagasaginting-code/PemrogramanTRPL">PemrogramanTRPL</a> · <a href="https://github.com/felichpehagasaginting-code/Sawit-Lestari-Edu">Sawit-Lestari-Edu</a> · <a href="https://github.com/felichpehagasaginting-code/Estate-Harvest-Rotation-Planner">Estate-Harvest-Rotation-Planner</a></sub>
 
 ---
 
-<div align="center">
+## 2026 in review
 
-<!-- FOOTER WITH ANIMATED MATCHA WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EAF4CE,50:8AA82A,100:556B14&height=120&section=footer" width="100%" />
+<p align="center">
+  <img src="assets/wrapped-2026/02-streak-snake.svg" width="100%" alt="One streak. 35 days. From October 3 to November 6, 2026 with 3,710 contributions. Peak day was October 10 with 234 contributions." />
+</p>
 
-### 🌿 [Explore interactive 3D demos & full case studies on felich.dev](https://felich-dev.vercel.app) 🚀
+<br />
 
-</div>
+<p align="center">
+  <img src="assets/wrapped-2026/03-monthly-rhythm.svg" width="100%" alt="Quiet from Jan to May (56 contributions total). October peaked with 3,196 contributions (62% of the year)." />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="assets/wrapped-2026/04-stack-matrix.svg" width="100%" alt="28 original public repositories shipped. 43% written in TypeScript (12), plus Python (4), JavaScript (4), HTML (2), Dart (1), Java (1), and Docs/Other (4)." />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="assets/wrapped-2026/05-monthly-bars.svg" width="100%" alt="5,143 contributions in 2026 across 12 months, peaking in October with 3,196 contributions." />
+</p>
+
+---
+
+## Core stack
+
+- **Languages:** TypeScript, Python, JavaScript, Dart, Java, C++
+- **Web & Mobile:** Next.js, React, Vite, Tailwind CSS, Flutter, FastAPI, Express
+- **Data & Edge:** PostgreSQL / TimescaleDB, Firebase, MQTT / LoRa, MAX78000, Docker, Linux, Git
+
+---
+
+<sub>Portfolio: <a href="https://lichz-eng.vercel.app">lichz-eng.vercel.app</a> · Contact: <a href="mailto:felichpehagasa@gmail.com">felichpehagasa@gmail.com</a> · Data snapshot: Dec 27, 2026 (generated with <code>scripts/build_wrapped_svgs.py</code>)</sub>
