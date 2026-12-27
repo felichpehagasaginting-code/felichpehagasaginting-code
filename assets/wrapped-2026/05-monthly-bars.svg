@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
-  <title id="t">5,143 contributions in 2026.</title>
-  <desc id="d">Monthly bar chart of 2026 GitHub contributions from January to December, highlighting October as the peak month with 3,196 contributions.</desc>
+  <title id="t">13,696 contributions in 2026.</title>
+  <desc id="d">Monthly bar chart of 2026 GitHub contributions (including private repos) from January to December, peaking in Oct with 6,116 contributions.</desc>
   <rect width="1200" height="520" rx="28" fill="#F7F3EA"/>
-  <text x="64" y="106" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="900" letter-spacing="-2.4" fill="#0E1117"><tspan fill="#1144D8">5,143 contributions</tspan> in 2026.</text>
+  <text x="64" y="106" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-2.4" fill="#0E1117"><tspan fill="#1144D8">13,696 contributions</tspan> in 2026.</text>
   <rect x="64.0" y="443" width="83.8" height="3" fill="#0E1117" opacity="0.2"/>
   <text x="105.9" y="478" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#575049">Jan</text>
   <rect x="153.8" y="443" width="83.8" height="3" fill="#0E1117" opacity="0.2"/>
@@ -15,22 +15,23 @@
   <text x="465.2" y="478" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#575049">May</text>
   <rect x="513.2" y="440.0" width="83.8" height="6.0" fill="#0E1117"/>
   <text x="555.1" y="478" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#575049">Jun</text>
-  <rect x="603.0" y="440.0" width="83.8" height="6.0" fill="#0E1117"/>
+  <rect x="603.0" y="363.0" width="83.8" height="83.0" fill="#0E1117"/>
+  <text x="644.9" y="351.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#0E1117">1,900</text>
   <text x="644.9" y="478" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#575049">Jul</text>
-  <rect x="692.8" y="432.0" width="83.8" height="14.0" fill="#0E1117"/>
-  <text x="734.7" y="420.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#0E1117">162</text>
+  <rect x="692.8" y="382.0" width="83.8" height="64.0" fill="#0E1117"/>
+  <text x="734.7" y="370.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#0E1117">1,456</text>
   <text x="734.7" y="478" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#575049">Aug</text>
-  <rect x="782.7" y="390.0" width="83.8" height="56.0" fill="#0E1117"/>
-  <text x="824.6" y="378.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#0E1117">673</text>
+  <rect x="782.7" y="375.0" width="83.8" height="71.0" fill="#0E1117"/>
+  <text x="824.6" y="363.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#0E1117">1,611</text>
   <text x="824.6" y="478" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#575049">Sep</text>
   <rect x="872.5" y="178.0" width="83.8" height="268.0" fill="#1144D8"/>
-  <text x="914.4" y="166.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#1144D8">3,196</text>
+  <text x="914.4" y="166.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#1144D8">6,116</text>
   <text x="914.4" y="478" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#1144D8">Oct</text>
-  <rect x="962.3" y="390.0" width="83.8" height="56.0" fill="#0E1117"/>
-  <text x="1004.2" y="378.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#0E1117">663</text>
+  <rect x="962.3" y="349.0" width="83.8" height="97.0" fill="#0E1117"/>
+  <text x="1004.2" y="337.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#0E1117">2,218</text>
   <text x="1004.2" y="478" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#575049">Nov</text>
-  <rect x="1052.2" y="423.0" width="83.8" height="23.0" fill="#0E1117"/>
-  <text x="1094.1" y="411.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#0E1117">275</text>
+  <rect x="1052.2" y="434.0" width="83.8" height="12.0" fill="#0E1117"/>
+  <text x="1094.1" y="422.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#0E1117">276</text>
   <text x="1094.1" y="478" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#575049">Dec</text>
   <line x1="64" y1="446" x2="1136" y2="446" stroke="#0E1117" stroke-width="2.5"/>
 </svg>

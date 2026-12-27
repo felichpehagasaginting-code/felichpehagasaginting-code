@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
-  <title id="t">Quiet from Jan to May. Peak in October.</title>
-  <desc id="d">Monthly 2026 GitHub contributions curve showing a quiet stretch from January to May (56 total) and a sharp peak in October (3,196 contributions).</desc>
+  <title id="t">Quiet from Jan to Jun. Peak in October.</title>
+  <desc id="d">Monthly 2026 GitHub contributions curve (including private repos) showing a quiet stretch from January to June (119 total) and a peak in Oct (6,116 contributions).</desc>
   <defs>
     <linearGradient id="sunsetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#4C1D95"/>
@@ -12,14 +12,14 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="560" rx="28" fill="#FFF8EE"/>
-  <text x="64" y="102" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="900" letter-spacing="-2.4" fill="#0E1117">Quiet from <tspan fill="#C43E08">Jan to May.</tspan></text>
-  <text x="64" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="500" fill="#575049">October alone brought <tspan font-weight="800" fill="#0E1117">3,196 contributions</tspan> (62% of the year).</text>
-  <rect x="64.0" y="206" width="433.7" height="286" fill="#FDE9DA"/>
-  <text x="82.0" y="236" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#9A3412">Quiet stretch · 56 total</text>
-  <path d="M 64.00 492.00 C 96.48 492.00, 128.97 492.00, 161.45 492.00 C 193.94 492.00, 226.42 491.71, 258.91 491.13 C 291.39 490.54, 323.88 488.50, 356.36 488.50 C 388.85 488.50, 421.33 491.92, 453.82 491.92 C 486.30 491.92, 518.79 489.66, 551.27 488.66 C 583.76 487.67, 616.24 487.31, 648.73 485.96 C 681.21 484.61, 713.70 485.80, 746.18 479.13 C 778.67 472.45, 811.15 478.57, 843.64 438.51 C 876.12 398.46, 908.61 238.00, 941.09 238.00 C 973.58 238.00, 1006.06 409.51, 1038.55 439.31 C 1071.03 469.11, 1103.52 462.23, 1136.00 470.14 L 1136.00 492.00 L 64.00 492.00 Z" fill="url(#sunsetGrad)"/>
+  <text x="64" y="102" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="900" letter-spacing="-2.4" fill="#0E1117">Quiet from <tspan fill="#C43E08">Jan to Jun.</tspan></text>
+  <text x="64" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="500" fill="#575049">October alone brought <tspan font-weight="800" fill="#0E1117">6,116 contributions</tspan> (45% of the year).</text>
+  <rect x="64.0" y="206" width="531.1" height="286" fill="#FDE9DA"/>
+  <text x="82.0" y="236" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#9A3412">Quiet stretch · 119 total</text>
+  <path d="M 64.00 492.00 C 96.48 492.00, 128.97 492.00, 161.45 492.00 C 193.94 492.00, 226.42 491.85, 258.91 491.54 C 291.39 491.24, 323.88 490.17, 356.36 490.17 C 388.85 490.17, 421.33 491.21, 453.82 491.21 C 486.30 491.21, 518.79 491.21, 551.27 490.13 C 583.76 489.05, 616.24 413.09, 648.73 413.09 C 681.21 413.09, 713.70 431.53, 746.18 431.53 C 778.67 431.53, 811.15 431.53, 843.64 425.09 C 876.12 418.66, 908.61 238.00, 941.09 238.00 C 973.58 238.00, 1006.06 359.46, 1038.55 399.89 C 1071.03 440.31, 1103.52 453.65, 1136.00 480.54 L 1136.00 492.00 L 64.00 492.00 Z" fill="url(#sunsetGrad)"/>
   <line x1="64" y1="492" x2="1136" y2="492" stroke="#0E1117" stroke-width="2.5"/>
   <line x1="941.1" y1="204" x2="941.1" y2="492" stroke="#0E1117" stroke-width="2.2"/>
-  <text x="941.1" y="192" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="900" fill="#0E1117">Oct · 3,196</text>
+  <text x="941.1" y="192" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="900" fill="#0E1117">Oct · 6,116</text>
   <text x="64.0" y="522" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#575049">Jan</text>
   <text x="161.5" y="522" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#575049">Feb</text>
   <text x="258.9" y="522" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#575049">Mar</text>

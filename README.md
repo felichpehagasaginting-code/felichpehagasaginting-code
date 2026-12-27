@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://lichz-eng.vercel.app">
-    <img src="assets/wrapped-2026/01-hero-bento.svg" width="100%" alt="felich — 2026 GitHub Wrapped: 5,143 contributions, 28 original public repositories, October peak, 35-day streak, and 124 active days." />
+    <img src="assets/wrapped-2026/01-hero-bento.svg" width="100%" alt="felich — 2026 GitHub Wrapped: 13,696 contributions including private repos, 30 owned repositories (28 public, 2 private), October peak, 49-day streak, and 168 active days." />
   </a>
 </div>
 
@@ -65,25 +65,25 @@ Software and Edge AI engineer based in Bekasi, studying **D4 TRPL** at Politekni
 ## 2026 in review
 
 <p align="center">
-  <img src="assets/wrapped-2026/02-streak-snake.svg" width="100%" alt="One streak. 35 days. From October 3 to November 6, 2026 with 3,710 contributions. Peak day was October 10 with 234 contributions." />
+  <img src="assets/wrapped-2026/02-streak-snake.svg" width="100%" alt="One streak. 49 days. From July 1 to August 18, 2026 with 3,234 contributions (including private repos)." />
 </p>
 
 <br />
 
 <p align="center">
-  <img src="assets/wrapped-2026/03-monthly-rhythm.svg" width="100%" alt="Quiet from Jan to May (56 contributions total). October peaked with 3,196 contributions (62% of the year)." />
+  <img src="assets/wrapped-2026/03-monthly-rhythm.svg" width="100%" alt="Quiet from Jan to Jun (119 contributions total). October peaked with 6,116 contributions (45% of the year)." />
 </p>
 
 <br />
 
 <p align="center">
-  <img src="assets/wrapped-2026/04-stack-matrix.svg" width="100%" alt="28 original public repositories shipped. 43% written in TypeScript (12), plus Python (4), JavaScript (4), HTML (2), Dart (1), Java (1), and Docs/Other (4)." />
+  <img src="assets/wrapped-2026/04-stack-matrix.svg" width="100%" alt="30 owned repositories shipped (28 public, 2 private). 43% written in TypeScript (13), plus Python (6), JavaScript (4), Docs/Other (3), HTML (2), Dart (1), and Java (1)." />
 </p>
 
 <br />
 
 <p align="center">
-  <img src="assets/wrapped-2026/05-monthly-bars.svg" width="100%" alt="5,143 contributions in 2026 across 12 months, peaking in October with 3,196 contributions." />
+  <img src="assets/wrapped-2026/05-monthly-bars.svg" width="100%" alt="13,696 contributions in 2026 (including private repos) across 12 months, peaking in October with 6,116 contributions." />
 </p>
 
 ---

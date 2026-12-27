@@ -1,79 +1,79 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
   <title id="t">felich — 2026 GitHub Wrapped Summary</title>
-  <desc id="d">5,143 contributions, 28 original public repositories, 124 active days, 35-day longest streak, busiest month Oct (3,196).</desc>
+  <desc id="d">13,696 contributions including private repositories, 30 original repositories, 168 active days, 49-day longest streak, busiest month Oct (6,116).</desc>
   <rect width="1200" height="675" rx="28" fill="#FAF7F0"/>
   <text x="40" y="64" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="-1.4" fill="#0E1117">felich</text>
   <text x="1160" y="62" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="-0.6" fill="#575049">Wrapped 2026</text>
   <rect x="36" y="88" width="556" height="552" rx="24" fill="#0E1117"/>
-  <text x="72" y="138" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" fill="#C8C2B8">contributions in 2026</text>
-  <text x="68" y="226" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="108" font-weight="900" letter-spacing="-4.2" fill="#FAF7F0">5,143</text>
+  <text x="72" y="138" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" fill="#C8C2B8">contributions in 2026 (incl. private)</text>
+  <text x="68" y="226" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="96" font-weight="900" letter-spacing="-3.8" fill="#FAF7F0">13,696</text>
   <rect x="72" y="272" width="14" height="14" rx="4" fill="#639BFF"/>
-  <text x="95" y="286" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#FAF7F0">Peak: Oct (3,196)</text>
-  <rect x="300" y="272" width="14" height="14" rx="4" fill="#F5B041"/>
-  <text x="323" y="286" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#FAF7F0">41 / active day</text>
+  <text x="95" y="286" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#FAF7F0">Peak: Oct (6,116)</text>
+  <rect x="308" y="272" width="14" height="14" rx="4" fill="#F5B041"/>
+  <text x="331" y="286" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#FAF7F0">82 / active day</text>
   <rect x="72.0" y="312" width="152.0" height="268" rx="14" fill="#171C28"/>
-  <rect x="72.0" y="527.0" width="152.0" height="53.0" rx="14" fill="#639BFF"/>
-  <text x="148.0" y="515.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#D5DFEF">673</text>
+  <rect x="72.0" y="514.0" width="152.0" height="66.0" rx="14" fill="#639BFF"/>
+  <text x="148.0" y="502.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#D5DFEF">1,611</text>
   <text x="148.0" y="614" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#B5BDCB">Sep 2026</text>
   <rect x="238.0" y="312" width="152.0" height="268" rx="14" fill="#171C28"/>
   <rect x="238.0" y="328.0" width="152.0" height="252.0" rx="14" fill="#639BFF"/>
   <rect x="238.0" y="316.0" width="152.0" height="7" rx="3.5" fill="#F5B041"/>
-  <text x="314.0" y="366.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#0E1117">3,196</text>
+  <text x="314.0" y="366.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#0E1117">6,116</text>
   <text x="314.0" y="614" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#B5BDCB">Oct 2026</text>
   <rect x="404.0" y="312" width="152.0" height="268" rx="14" fill="#171C28"/>
-  <rect x="404.0" y="528.0" width="152.0" height="52.0" rx="14" fill="#639BFF"/>
-  <text x="480.0" y="516.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#D5DFEF">663</text>
+  <rect x="404.0" y="489.0" width="152.0" height="91.0" rx="14" fill="#639BFF"/>
+  <text x="480.0" y="477.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#D5DFEF">2,218</text>
   <text x="480.0" y="614" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#B5BDCB">Nov 2026</text>
   <rect x="608" y="88" width="556" height="126" rx="20" fill="#1144D8"/>
-  <text x="640" y="162" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="-2.5" fill="#FFFFFF">28</text>
-  <text x="642" y="194" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#E6ECFF">original public repositories</text>
+  <text x="640" y="162" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="-2.5" fill="#FFFFFF">30</text>
+  <text x="642" y="194" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#E6ECFF">28 public · 2 private repos</text>
   <rect x="986" y="118" width="146" height="30" rx="15" fill="#0C31A1"/>
   <text x="1059" y="138" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">9 live demos</text>
   <rect x="986" y="156" width="146" height="30" rx="15" fill="#0C31A1"/>
   <text x="1059" y="176" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">4 starred repos</text>
   <rect x="608" y="230" width="556" height="126" rx="20" fill="#DBFE3B"/>
   <text x="640" y="302" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="900" letter-spacing="-2" fill="#0E1117">Oct</text>
-  <text x="642" y="335" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#232B05">busiest month · peak 234/day</text>
+  <text x="642" y="335" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#232B05">busiest month · peak 462/day</text>
   <rect x="916" y="324" width="13" height="4" rx="2" fill="#232B05" opacity="0.35"/>
   <rect x="935" y="324" width="13" height="4" rx="2" fill="#232B05" opacity="0.35"/>
   <rect x="954" y="321" width="13" height="7" rx="3" fill="#1A2203"/>
   <rect x="973" y="321" width="13" height="7" rx="3" fill="#1A2203"/>
   <rect x="992" y="321" width="13" height="7" rx="3" fill="#1A2203"/>
   <rect x="1011" y="321" width="13" height="7" rx="3" fill="#1A2203"/>
-  <rect x="1030" y="321" width="13" height="7" rx="3" fill="#1A2203"/>
-  <rect x="1049" y="321" width="13" height="7" rx="3" fill="#1A2203"/>
-  <rect x="1068" y="313" width="13" height="15" rx="3" fill="#1A2203"/>
+  <rect x="1030" y="306" width="13" height="22" rx="3" fill="#1A2203"/>
+  <rect x="1049" y="311" width="13" height="17" rx="3" fill="#1A2203"/>
+  <rect x="1068" y="309" width="13" height="19" rx="3" fill="#1A2203"/>
   <rect x="1087" y="256" width="13" height="72" rx="3" fill="#4B1FB8"/>
-  <rect x="1106" y="313" width="13" height="15" rx="3" fill="#1A2203"/>
+  <rect x="1106" y="302" width="13" height="26" rx="3" fill="#1A2203"/>
   <rect x="1125" y="321" width="13" height="7" rx="3" fill="#1A2203"/>
   <rect x="608" y="372" width="556" height="126" rx="20" fill="#D9F5E3"/>
-  <text x="640" y="446" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="-2.5" fill="#0D2B1D">35</text>
+  <text x="640" y="446" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="-2.5" fill="#0D2B1D">49</text>
   <text x="642" y="478" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#1E4D36">day longest streak</text>
-  <text x="1130" y="432" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#0D2B1D">Oct 3 – Nov 6</text>
-  <text x="1130" y="460" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#1E4D36">3,710 contributions</text>
+  <text x="1130" y="432" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#0D2B1D">Jul 1 – Aug 18</text>
+  <text x="1130" y="460" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#1E4D36">3,234 contributions</text>
   <rect x="608" y="514" width="556" height="126" rx="20" fill="#FFF4E6"/>
-  <text x="640" y="588" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="-2.5" fill="#1C1917">124</text>
+  <text x="640" y="588" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="-2.5" fill="#1C1917">168</text>
   <text x="642" y="620" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#575049">active days in 2026</text>
-  <rect x="883" y="530" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
-  <rect x="883" y="544" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
-  <rect x="883" y="558" width="11" height="11" rx="2.5" fill="#FB923C"/>
-  <rect x="883" y="572" width="11" height="11" rx="2.5" fill="#FB923C"/>
-  <rect x="883" y="586" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
-  <rect x="883" y="600" width="11" height="11" rx="2.5" fill="#9A3412"/>
-  <rect x="883" y="614" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
-  <rect x="897" y="530" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
-  <rect x="897" y="544" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
-  <rect x="897" y="558" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
-  <rect x="897" y="572" width="11" height="11" rx="2.5" fill="#FDBA74"/>
-  <rect x="897" y="586" width="11" height="11" rx="2.5" fill="#FDBA74"/>
-  <rect x="897" y="600" width="11" height="11" rx="2.5" fill="#FDBA74"/>
-  <rect x="897" y="614" width="11" height="11" rx="2.5" fill="#FDBA74"/>
-  <rect x="911" y="530" width="11" height="11" rx="2.5" fill="#FDBA74"/>
-  <rect x="911" y="544" width="11" height="11" rx="2.5" fill="#FDBA74"/>
-  <rect x="911" y="558" width="11" height="11" rx="2.5" fill="#FDBA74"/>
+  <rect x="883" y="530" width="11" height="11" rx="2.5" fill="#FDBA74"/>
+  <rect x="883" y="544" width="11" height="11" rx="2.5" fill="#FB923C"/>
+  <rect x="883" y="558" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="883" y="572" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="883" y="586" width="11" height="11" rx="2.5" fill="#FB923C"/>
+  <rect x="883" y="600" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="883" y="614" width="11" height="11" rx="2.5" fill="#FB923C"/>
+  <rect x="897" y="530" width="11" height="11" rx="2.5" fill="#FB923C"/>
+  <rect x="897" y="544" width="11" height="11" rx="2.5" fill="#FB923C"/>
+  <rect x="897" y="558" width="11" height="11" rx="2.5" fill="#FB923C"/>
+  <rect x="897" y="572" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="897" y="586" width="11" height="11" rx="2.5" fill="#FB923C"/>
+  <rect x="897" y="600" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="897" y="614" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="911" y="530" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="911" y="544" width="11" height="11" rx="2.5" fill="#FB923C"/>
+  <rect x="911" y="558" width="11" height="11" rx="2.5" fill="#EA580C"/>
   <rect x="911" y="572" width="11" height="11" rx="2.5" fill="#EA580C"/>
-  <rect x="911" y="586" width="11" height="11" rx="2.5" fill="#FDBA74"/>
-  <rect x="911" y="600" width="11" height="11" rx="2.5" fill="#FDBA74"/>
+  <rect x="911" y="586" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="911" y="600" width="11" height="11" rx="2.5" fill="#FB923C"/>
   <rect x="911" y="614" width="11" height="11" rx="2.5" fill="#FDBA74"/>
   <rect x="925" y="530" width="11" height="11" rx="2.5" fill="#FDBA74"/>
   <rect x="925" y="544" width="11" height="11" rx="2.5" fill="#EA580C"/>
@@ -89,37 +89,37 @@
   <rect x="939" y="586" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
   <rect x="939" y="600" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
   <rect x="939" y="614" width="11" height="11" rx="2.5" fill="#FDBA74"/>
-  <rect x="953" y="530" width="11" height="11" rx="2.5" fill="#9A3412"/>
-  <rect x="953" y="544" width="11" height="11" rx="2.5" fill="#9A3412"/>
+  <rect x="953" y="530" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="953" y="544" width="11" height="11" rx="2.5" fill="#EA580C"/>
   <rect x="953" y="558" width="11" height="11" rx="2.5" fill="#EA580C"/>
-  <rect x="953" y="572" width="11" height="11" rx="2.5" fill="#9A3412"/>
-  <rect x="953" y="586" width="11" height="11" rx="2.5" fill="#9A3412"/>
-  <rect x="953" y="600" width="11" height="11" rx="2.5" fill="#9A3412"/>
+  <rect x="953" y="572" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="953" y="586" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="953" y="600" width="11" height="11" rx="2.5" fill="#EA580C"/>
   <rect x="953" y="614" width="11" height="11" rx="2.5" fill="#9A3412"/>
-  <rect x="967" y="530" width="11" height="11" rx="2.5" fill="#9A3412"/>
-  <rect x="967" y="544" width="11" height="11" rx="2.5" fill="#9A3412"/>
-  <rect x="967" y="558" width="11" height="11" rx="2.5" fill="#9A3412"/>
-  <rect x="967" y="572" width="11" height="11" rx="2.5" fill="#9A3412"/>
-  <rect x="967" y="586" width="11" height="11" rx="2.5" fill="#9A3412"/>
+  <rect x="967" y="530" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="967" y="544" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="967" y="558" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="967" y="572" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="967" y="586" width="11" height="11" rx="2.5" fill="#EA580C"/>
   <rect x="967" y="600" width="11" height="11" rx="2.5" fill="#EA580C"/>
-  <rect x="967" y="614" width="11" height="11" rx="2.5" fill="#9A3412"/>
+  <rect x="967" y="614" width="11" height="11" rx="2.5" fill="#EA580C"/>
   <rect x="981" y="530" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="981" y="544" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="981" y="558" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="981" y="572" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="981" y="586" width="11" height="11" rx="2.5" fill="#9A3412"/>
-  <rect x="981" y="600" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="981" y="600" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="981" y="614" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="995" y="530" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="995" y="544" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="995" y="558" width="11" height="11" rx="2.5" fill="#9A3412"/>
-  <rect x="995" y="572" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="995" y="572" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="995" y="586" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="995" y="600" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="995" y="614" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="1009" y="530" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="1009" y="544" width="11" height="11" rx="2.5" fill="#9A3412"/>
-  <rect x="1009" y="558" width="11" height="11" rx="2.5" fill="#EA580C"/>
+  <rect x="1009" y="558" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="1009" y="572" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="1009" y="586" width="11" height="11" rx="2.5" fill="#9A3412"/>
   <rect x="1009" y="600" width="11" height="11" rx="2.5" fill="#FDBA74"/>
@@ -146,7 +146,7 @@
   <rect x="1051" y="600" width="11" height="11" rx="2.5" fill="#FDBA74"/>
   <rect x="1051" y="614" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
   <rect x="1065" y="530" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
-  <rect x="1065" y="544" width="11" height="11" rx="2.5" fill="#9A3412"/>
+  <rect x="1065" y="544" width="11" height="11" rx="2.5" fill="#EA580C"/>
   <rect x="1065" y="558" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
   <rect x="1065" y="572" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
   <rect x="1065" y="586" width="11" height="11" rx="2.5" fill="#FDBA74"/>
@@ -154,15 +154,15 @@
   <rect x="1065" y="614" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
   <rect x="1079" y="530" width="11" height="11" rx="2.5" fill="#FDBA74"/>
   <rect x="1079" y="544" width="11" height="11" rx="2.5" fill="#FDBA74"/>
-  <rect x="1079" y="558" width="11" height="11" rx="2.5" fill="#9A3412"/>
+  <rect x="1079" y="558" width="11" height="11" rx="2.5" fill="#EA580C"/>
   <rect x="1079" y="572" width="11" height="11" rx="2.5" fill="#FDBA74"/>
   <rect x="1079" y="586" width="11" height="11" rx="2.5" fill="#FDBA74"/>
   <rect x="1079" y="600" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
   <rect x="1079" y="614" width="11" height="11" rx="2.5" fill="#FDBA74"/>
   <rect x="1093" y="530" width="11" height="11" rx="2.5" fill="#FDBA74"/>
-  <rect x="1093" y="544" width="11" height="11" rx="2.5" fill="#FDBA74"/>
+  <rect x="1093" y="544" width="11" height="11" rx="2.5" fill="#FB923C"/>
   <rect x="1093" y="558" width="11" height="11" rx="2.5" fill="#FDBA74"/>
-  <rect x="1093" y="572" width="11" height="11" rx="2.5" fill="#FDBA74"/>
+  <rect x="1093" y="572" width="11" height="11" rx="2.5" fill="#FB923C"/>
   <rect x="1093" y="586" width="11" height="11" rx="2.5" fill="#EAE2D6"/>
   <rect x="1093" y="600" width="11" height="11" rx="2.5" fill="#FDBA74"/>
   <rect x="1093" y="614" width="11" height="11" rx="2.5" fill="#FDBA74"/>

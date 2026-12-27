@@ -1,44 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="t d">
-  <title id="t">One streak. 35 days.</title>
-  <desc id="d">Longest GitHub streak in 2026: 35 consecutive days from October 3 to November 6, totaling 3,710 contributions. Peak day was October 10 with 234 contributions.</desc>
+  <title id="t">One streak. 49 days.</title>
+  <desc id="d">Longest GitHub streak in 2026 (including private repos): 49 consecutive days from July 1 – August 18, 2026, totaling 3,234 contributions.</desc>
   <rect width="1200" height="650" rx="28" fill="#F25016"/>
-  <text x="64" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="900" letter-spacing="-3.2" fill="#1A0A04">One streak. <tspan fill="#FFF7EE">35 days.</tspan></text>
-  <rect x="64.0" y="176.0" width="89.6" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="159.6" y="176.0" width="89.6" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="255.2" y="176.0" width="89.6" height="98" rx="8" fill="#1A0A04"/>
-  <rect x="350.8" y="176.0" width="89.6" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="446.4" y="176.0" width="89.6" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="542.0" y="176.0" width="89.6" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="637.6" y="176.0" width="89.6" height="98" rx="8" fill="#1A0A04"/>
-  <rect x="733.2" y="176.0" width="89.6" height="98" rx="8" fill="#1A0A04"/>
-  <circle cx="778.0" cy="225.0" r="9" fill="#F25016"/>
-  <rect x="828.8" y="176.0" width="89.6" height="98" rx="8" fill="#1A0A04"/>
-  <rect x="924.4" y="176.0" width="89.6" height="98" rx="8" fill="#1A0A04"/>
-  <path d="M 1020.00 176.00 A 116.00 116.00 0 0 1 1117.76 229.56 L 1035.17 282.31 A 18.00 18.00 0 0 0 1020.00 274.00 Z" fill="#1A0A04"/>
-  <path d="M 1122.95 238.55 A 116.00 116.00 0 0 1 1122.95 345.45 L 1035.98 300.29 A 18.00 18.00 0 0 0 1035.98 283.71 Z" fill="#1A0A04"/>
-  <path d="M 1117.76 354.44 A 116.00 116.00 0 0 1 1020.00 408.00 L 1020.00 310.00 A 18.00 18.00 0 0 0 1035.17 301.69 Z" fill="#1A0A04"/>
-  <rect x="927.3" y="310.0" width="86.7" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="834.7" y="310.0" width="86.7" height="98" rx="8" fill="#1A0A04"/>
-  <rect x="742.0" y="310.0" width="86.7" height="98" rx="8" fill="#1A0A04"/>
-  <rect x="649.3" y="310.0" width="86.7" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="556.7" y="310.0" width="86.7" height="98" rx="8" fill="#1A0A04"/>
-  <rect x="464.0" y="310.0" width="86.7" height="98" rx="8" fill="#1A0A04"/>
-  <rect x="371.3" y="310.0" width="86.7" height="98" rx="8" fill="#1A0A04"/>
-  <rect x="278.7" y="310.0" width="86.7" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="186.0" y="310.0" width="86.7" height="98" rx="8" fill="#1A0A04"/>
-  <path d="M 180.00 310.00 A 116.00 116.00 0 0 0 82.24 363.56 L 164.83 416.31 A 18.00 18.00 0 0 1 180.00 408.00 Z" fill="#1A0A04"/>
-  <path d="M 77.05 372.55 A 116.00 116.00 0 0 0 77.05 479.45 L 164.02 434.29 A 18.00 18.00 0 0 1 164.02 417.71 Z" fill="#1A0A04"/>
-  <path d="M 82.24 488.44 A 116.00 116.00 0 0 0 180.00 542.00 L 180.00 444.00 A 18.00 18.00 0 0 1 164.83 435.69 Z" fill="#FFF7EE"/>
-  <rect x="186.0" y="444.0" width="89.6" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="281.6" y="444.0" width="89.6" height="98" rx="8" fill="#1A0A04"/>
-  <rect x="377.2" y="444.0" width="89.6" height="98" rx="8" fill="#1A0A04"/>
-  <rect x="472.8" y="444.0" width="89.6" height="98" rx="8" fill="#1A0A04"/>
-  <rect x="568.4" y="444.0" width="89.6" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="664.0" y="444.0" width="89.6" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="759.6" y="444.0" width="89.6" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="855.2" y="444.0" width="89.6" height="98" rx="8" fill="#FFF7EE"/>
-  <rect x="950.8" y="444.0" width="89.6" height="98" rx="8" fill="#1A0A04"/>
-  <rect x="1046.4" y="444.0" width="89.6" height="98" rx="8" fill="#FFF7EE"/>
-  <text x="64" y="592" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#1A0A04">October 3 – November 6, 2026  ·  3,710 contributions</text>
-  <text x="1136" y="592" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#1A0A04">Dark = 105+/day  ·  Light = &lt;105/day  ·  Dot = peak day (Oct 10, 234)</text>
+  <text x="64" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="900" letter-spacing="-3.2" fill="#1A0A04">One streak. <tspan fill="#FFF7EE">49 days.</tspan></text>
+  <rect x="64.0" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="127.7" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="191.5" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="255.2" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="318.9" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="382.7" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="446.4" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="510.1" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="573.9" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="637.6" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="701.3" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="765.1" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="828.8" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="892.5" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="956.3" y="176.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <path d="M 1020.00 176.00 A 116.00 116.00 0 0 1 1117.76 229.56 L 1035.17 282.31 A 18.00 18.00 0 0 0 1020.00 274.00 Z" fill="#FFF7EE"/>
+  <path d="M 1122.95 238.55 A 116.00 116.00 0 0 1 1122.95 345.45 L 1035.98 300.29 A 18.00 18.00 0 0 0 1035.98 283.71 Z" fill="#FFF7EE"/>
+  <path d="M 1117.76 354.44 A 116.00 116.00 0 0 1 1020.00 408.00 L 1020.00 310.00 A 18.00 18.00 0 0 0 1035.17 301.69 Z" fill="#FFF7EE"/>
+  <rect x="955.8" y="310.0" width="58.2" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="891.7" y="310.0" width="58.2" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="827.5" y="310.0" width="58.2" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="763.4" y="310.0" width="58.2" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="699.2" y="310.0" width="58.2" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="635.1" y="310.0" width="58.2" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="570.9" y="310.0" width="58.2" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="506.8" y="310.0" width="58.2" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="442.6" y="310.0" width="58.2" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="378.5" y="310.0" width="58.2" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="314.3" y="310.0" width="58.2" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="250.2" y="310.0" width="58.2" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="186.0" y="310.0" width="58.2" height="98" rx="7" fill="#1A0A04"/>
+  <path d="M 180.00 310.00 A 116.00 116.00 0 0 0 82.24 363.56 L 164.83 416.31 A 18.00 18.00 0 0 1 180.00 408.00 Z" fill="#FFF7EE"/>
+  <path d="M 77.05 372.55 A 116.00 116.00 0 0 0 77.05 479.45 L 164.02 434.29 A 18.00 18.00 0 0 1 164.02 417.71 Z" fill="#FFF7EE"/>
+  <path d="M 82.24 488.44 A 116.00 116.00 0 0 0 180.00 542.00 L 180.00 444.00 A 18.00 18.00 0 0 1 164.83 435.69 Z" fill="#1A0A04"/>
+  <rect x="186.0" y="444.0" width="57.7" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="249.7" y="444.0" width="57.7" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="313.5" y="444.0" width="57.7" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="377.2" y="444.0" width="57.7" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="440.9" y="444.0" width="57.7" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="504.7" y="444.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="568.4" y="444.0" width="57.7" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="632.1" y="444.0" width="57.7" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="695.9" y="444.0" width="57.7" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="759.6" y="444.0" width="57.7" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="823.3" y="444.0" width="57.7" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="887.1" y="444.0" width="57.7" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="950.8" y="444.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <rect x="1014.5" y="444.0" width="57.7" height="98" rx="7" fill="#1A0A04"/>
+  <rect x="1078.3" y="444.0" width="57.7" height="98" rx="7" fill="#FFF7EE"/>
+  <text x="64" y="592" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#1A0A04">July 1 – August 18, 2026  ·  3,234 contributions</text>
+  <text x="1136" y="592" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#1A0A04">Dark = 68+/day (median)  ·  Light = &lt;68/day</text>
 </svg>
